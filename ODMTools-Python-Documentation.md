@@ -1,9 +1,10 @@
 1. Introduction and Software Description
 2. Installation Information
 3. [Connecting to an ODM Database](https://github.com/UCHIC/ODMToolsPython/blob/master/doc/MarkdownFiles/DatabaseConnections.md) 
-4. Selecting Data Series
+4. [Selecting Data Series](https://github.com/UCHIC/ODMToolsPython/blob/master/doc/MarkdownFiles/SelectingSeries.md) 
     * Using the Simple Filter
-5. Visualizing Data Series
+5. [Visualizing Data Series]
+(https://github.com/UCHIC/ODMToolsPython/blob/master/doc/MarkdownFiles/VisualizingSeries.md) 
     * Multiple Data Series
     * Legend
     * Plot Options
