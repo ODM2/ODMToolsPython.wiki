@@ -1,6 +1,6 @@
 1. Introduction and Software Description
 2. Installation Information
-3. [Connecting to an ODM Database](https://github.com/UCHIC/ODMToolsPython/blob/master/doc/ODMToolsPython/DatabaseConnections.md) 
+3. [Connecting to an ODM Database](https://github.com/UCHIC/ODMToolsPython/blob/master/doc/ODMTools-Python/DatabaseConnections.md) 
 4. Selecting Data Series
     * Using the Simple Filter
 5. Visualizing Data Series
