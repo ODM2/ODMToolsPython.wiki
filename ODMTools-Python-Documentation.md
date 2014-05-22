@@ -1,18 +1,20 @@
 1. Introduction and Software Description
 2. Installation Information
-3. Connecting to an ODM Database
+3. [Connecting to an ODM Database](https://github.com/UCHIC/ODMTools-Python/blob/master/doc/ODMTools-Python/DatabaseConnections.md) 
 4. Selecting Data Series
     * Using the Simple Filter
 5. Visualizing Data Series
     * Multiple Data Series
-    * Restricting Date Range
     * Legend
+    * Plot Options
+        * Time Series Plot and Probability Plot
+        * Histogram
+        * Box and Whisker
+        * Subplot Option
+    * Restricting Date Range
     * Plot Tools: Zooming and Panning
-    * Time Series
-    * Probability
-    * Histogram
-    * Box and Whisker
     * Summarizing Data Series
+    * Saving a Plot
 6. Exporting Data Series
 7. Dockable Windows
 8. Editing Data Series
