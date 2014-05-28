@@ -17,11 +17,11 @@
     * Summarizing Data Series
     * Saving a Plot
 6. Exporting Data Series
-7. Dockable Windows
-8. Editing Data Series
+7. [Dockable Windows] (https://github.com/UCHIC/ODMToolsPython/blob/master/doc/MarkdownFiles/DockableWindows.md) 
+8. [Editing Data Series] (https://github.com/UCHIC/ODMToolsPython/blob/master/doc/MarkdownFiles/EditingSeries.md) 
     * Select Series for Editing
     * Scripting Edits with Python
-9. Editing Tasks
+9. [Editing Tasks] (https://github.com/UCHIC/ODMToolsPython/blob/master/doc/MarkdownFiles/EditingTasks.md) 
     * Selecting Points
     * Filtering Points
     * De-selecting Points
