@@ -1,4 +1,4 @@
-1. [Introduction] (https://github.com/UCHIC/ODMToolsPython/blob/master/doc/MarkdownFiles/Introduction.md) 
+1. [Introduction] (https://github.com/UCHIC/ODMToolsPython/blob/master/doc/MarkdownFiles/Intro.md) 
 2. [Software Architecture] (https://github.com/UCHIC/ODMToolsPython/blob/master/doc/MarkdownFiles/Architecture.md) 
 2. [Installation and Deployment] (https://github.com/UCHIC/ODMToolsPython/blob/master/doc/MarkdownFiles/Installation.md) 
 3. [Connecting to an ODM Database](https://github.com/UCHIC/ODMToolsPython/blob/master/doc/MarkdownFiles/DatabaseConnections.md) 
